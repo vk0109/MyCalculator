@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VK Calculator</title>
+
+<script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.14/dist/dotlottie-wc.js" type="module"></script>
+<link rel="stylesheet" href="basicalculator.css">
+</head>
+<body>
+
+<nav>
+    <h2>VK Calculator</h2>
+</nav>
+
+<section class="hero">
+
+    <div>
+        <dotlottie-wc
+            src="https://lottie.host/8d668d34-c88a-4c0f-bf7f-ce30cfda5cab/VZcdx8FVQu.lottie"
+            style="width:350px;height:350px"
+            autoplay
+            loop>
+        </dotlottie-wc>
+    </div>
+
+    <div class="calculator-card">
+
+        <h1>Basic Calculator</h1>
+
+        <div class="btn-container">
+
+            <button onclick="calculate('Addition')">Addition</button>
+
+            <button onclick="calculate('Subtraction')">Subtraction</button>
+
+            <button onclick="calculate('Multiplication')">Multiplication</button>
+
+            <button onclick="calculate('Division')">Division</button>
+
+            <button onclick="calculate('Modulus')">Modulus</button>
+
+            <button onclick="calculate('Exponentiation')">Exponentiation</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+
+const calculate = (operation) => {
+
+    let num1 = Number(prompt("Enter First Number"));
+    let num2 = Number(prompt("Enter Second Number"));
+
+    let result;
+
+    if(operation === "Addition"){
+        result = num1 + num2;
+    }
+
+    else if(operation === "Subtraction"){
+        result = num1 - num2;
+    }
+
+    else if(operation === "Multiplication"){
+        result = num1 * num2;
+    }
+
+    else if(operation === "Division"){
+        result = num1 / num2;
+    }
+
+    else if(operation === "Modulus"){
+        result = num1 % num2;
+    }
+
+    else if(operation === "Exponentiation"){
+        result = num1 ** num2;
+    }
+
+    console.log("First Number :", num1);
+    console.log("Second Number :", num2);
+    console.log("Operation :", operation);
+    console.log("Result :", result);
+
+    alert(
+        "First Number : " + num1 +
+        "\nSecond Number : " + num2 +
+        "\nOperation : " + operation +
+        "\nResult : " + result
+    );
+};
+
+</script>
+
+</body>
+</html>
